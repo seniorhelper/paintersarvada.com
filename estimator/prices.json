@@ -1041,10 +1041,10 @@
   "afterHoursLabel": "Evenings / weekends (commercial)"
  },
  "promo": {
-  "label": "Winter booking: 25% off labor",
-  "detail": "25% off labor — booked by Dec 31, 2026 (paint/materials not included)",
-  "pctLabor": 0.25,
-  "endsISO": "2026-12-31"
+  "label": "Current offer: $1,000 off interior painting, or $1,000 off exterior painting",
+  "detail": "Exceptions apply. Ask us which exceptions apply when you call or request your estimate.",
+  "pctLabor": 0,
+  "textOnly": true
  },
  "addons": [
   {
@@ -1100,7 +1100,7 @@
   "terms": [
    "This estimate is valid for 30 days from the date shown.",
    "Price covers the scope listed. Changes to scope, color changes after work starts, or hidden damage found during prep are quoted in writing before any extra work is done (painter labor $90/hr, carpentry $105/hr).",
-   "Paint and materials are included. Promotional discounts apply to labor only, never to paint or materials.",
+   "Paint and materials are included.",
    "Light furniture moving is included. Customer clears small items and valuables from work areas and provides access, power and water.",
    "Exterior work is scheduled for weather; dates may shift for rain, snow, or temperatures below the coating maker's minimum.",
    "Homes built before 1978 are handled with EPA RRP lead-safe work practices when the lead-safe line is included. Popcorn ceilings are removed only after a negative asbestos test.",

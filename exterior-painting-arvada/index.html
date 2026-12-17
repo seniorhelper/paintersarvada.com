@@ -133,8 +133,7 @@ fieldset.fl{border:0}.opts input{width:auto;flex:none;margin:0}.opts{display:fle
 document.querySelectorAll('.dd').forEach(function(x){var t=x.querySelector('button');t.addEventListener('click',function(e){e.stopPropagation();var o=x.hasAttribute('data-o');document.querySelectorAll('.dd').forEach(function(y){y.removeAttribute('data-o');y.querySelector('button').setAttribute('aria-expanded','false')});if(!o){x.setAttribute('data-o','');t.setAttribute('aria-expanded','true')}})});
 document.addEventListener('click',function(){document.querySelectorAll('.dd').forEach(function(y){y.removeAttribute('data-o');y.querySelector('button').setAttribute('aria-expanded','false')})});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.dd').forEach(function(y){y.removeAttribute('data-o')})});
-var L=0;function go(){if(L)return;L=1;var s=document.createElement('script');s.src='/dottie.js';document.body.appendChild(s)}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){addEventListener(e,go,{once:true,passive:true})});setTimeout(go,4000);
-if(Date.now()>=Date.UTC(2027,0,1,7)){document.querySelectorAll('#winter-offer').forEach(function(w){var d=w.querySelector('.wo-deal'),a=w.querySelector('.wo-after'),h=w.querySelector('h2');if(d)d.remove();if(a)a.hidden=false;if(h)h.textContent='Winter is interior season';});}})();</script><script>
+var L=0;function go(){if(L)return;L=1;var s=document.createElement('script');s.src='/dottie.js';document.body.appendChild(s)}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){addEventListener(e,go,{once:true,passive:true})});setTimeout(go,4000);})();</script><script>
 (function(){
  var t0=Date.now(),human=false;
  ['pointerdown','keydown','touchstart'].forEach(function(ev){document.addEventListener(ev,function(){human=true;},{passive:true});});

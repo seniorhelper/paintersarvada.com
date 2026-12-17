@@ -171,7 +171,8 @@
 
   function promoActive(P, est, today) {
     var pr = P.promo;
-    if (!pr || !est.project || !est.project.promo) return false;
+    /* The current offer is shown as text only; no automatic discount math. */
+    if (!pr || pr.textOnly || !pr.endsISO || !est.project || !est.project.promo) return false;
     var now = today ? new Date(today) : new Date();
     return now.getTime() <= new Date(pr.endsISO + "T23:59:59-07:00").getTime();
   }
@@ -210,7 +211,7 @@
     base = splitPatches(base);
 
     var promoOn = promoActive(P, est, opts.today);
-    if (proj.promo && !promoOn && P.promo) warn.push("The promo ended " + P.promo.endsISO + " and was not applied.");
+    if (proj.promo && !promoOn && P.promo && P.promo.endsISO) warn.push("The promo ended " + P.promo.endsISO + " and was not applied.");
     var zone = pick(P.zones, proj.zone || "metro", "metro") || {};
     var courtesy = num(proj.courtesy, 1e7, warn, "Courtesy discount");
     var cm = P.costModel;
